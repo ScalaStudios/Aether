@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 106 106">
+  <title>Aether</title>
+  <defs>
+    <linearGradient id="aether-color" gradientUnits="userSpaceOnUse" x1="35" y1="2" x2="65" y2="96">
+      <stop offset="0" stop-color="#84FFEA"/>
+      <stop offset=".32" stop-color="#0DE0D0"/>
+      <stop offset=".63" stop-color="#009CCE"/>
+      <stop offset="1" stop-color="#0046AD"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#aether-color)">
+    <path transform="translate(2 5)" d="M2 61L65 17Q79 7 95 8L54 46Q37 63 2 61Z"/>
+    <path transform="translate(2 5)" d="M19 88L95 17L85 88C70 85 62 74 63 61Q46 86 19 88Z"/>
+  </g>
+</svg>

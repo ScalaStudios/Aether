@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img"><title>icon-32</title><rect x="0" y="0" width="32" height="32" rx="0" fill="#111111"/><g transform="translate(6.5249457700650755 3.5199999999999996) scale(0.027071583514099783) translate(-291 -176)"><defs><linearGradient id="ribbon-34" gradientUnits="userSpaceOnUse" x1="304" y1="1098" x2="958" y2="176"><stop stop-color="#FC4F1B"/><stop offset=".52" stop-color="#FA7E26"/><stop offset="1" stop-color="#F7AD31"/></linearGradient></defs><path d="M706 176L409 300C335 337 291 409 291 480C291 537 317 575 369 605L925 919V934L760 836L573 901V1098L877 974C954 938 991 884 991 816C991 749 970 705 925 675L367 370V350L540 447L706 382Z" fill="url(#ribbon-34)"/><path d="M724 185L958 310V526L724 399Z" fill="url(#ribbon-34)"/><path d="M304 720L558 860V1088L304 947Z" fill="url(#ribbon-34)"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Aether</title>
+  <defs>
+    <linearGradient id="aether-tile" x1=".35" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#84FFEA"/>
+      <stop offset=".32" stop-color="#0DE0D0"/>
+      <stop offset=".63" stop-color="#009CCE"/>
+      <stop offset="1" stop-color="#0046AD"/>
+    </linearGradient>
+    <linearGradient id="aether-edge" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".85"/>
+      <stop offset=".32" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#004972" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="aether-porcelain" gradientUnits="userSpaceOnUse" x1="35" y1="7" x2="50" y2="93">
+      <stop stop-color="#fff"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#DDFDFF"/>
+    </linearGradient>
+    <filter id="aether-soft" x="-.25" y="-.25" width="1.5" height="1.5">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="aether-lift" x="-.25" y="-.25" width="1.5" height="1.5">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="aether-shape" d="M512 100C628 100 682 100 745 108C844 121 903 180 916 279C924 342 924 396 924 512C924 628 924 682 916 745C903 844 844 903 745 916C682 924 628 924 512 924C396 924 342 924 279 916C180 903 121 844 108 745C100 682 100 628 100 512C100 396 100 342 108 279C121 180 180 121 279 108C342 100 396 100 512 100Z"/>
+    <g id="aether-symbol">
+      <path d="M2 61L65 17Q79 7 95 8L54 46Q37 63 2 61Z"/>
+      <path d="M19 88L95 17L85 88C70 85 62 74 63 61Q46 86 19 88Z"/>
+    </g>
+  </defs>
+  <use href="#aether-shape" transform="translate(0 22)" fill="#101126" opacity=".24" filter="url(#aether-soft)"/>
+  <use href="#aether-shape" transform="translate(0 7)" fill="#004972"/>
+  <use href="#aether-shape" fill="url(#aether-tile)" stroke="url(#aether-edge)" stroke-width="7"/>
+  <g transform="translate(0 20)" filter="url(#aether-soft)" opacity=".28" fill="#004972">
+    <use href="#aether-symbol" transform="translate(176 234) scale(6.15)"/>
+  </g>
+  <g transform="translate(0 7)" filter="url(#aether-lift)" opacity=".28" fill="#004972">
+    <use href="#aether-symbol" transform="translate(176 234) scale(6.15)"/>
+  </g>
+  <use href="#aether-symbol" transform="translate(176 234) scale(6.15)" fill="url(#aether-porcelain)"/>
+</svg>

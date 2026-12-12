@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - A short chime plays when new mail arrives in a folder you get notifications for, once across all open tabs. Turn it off or play a test sound under Settings → Notifications; the switch is stored per browser.
 
+### Changed
+
+- Aether has its own logo, a paper plane, in the app header, on the sign-in page, in the browser tab and on notifications. The tab and notification icon was the Scala Studios mark before. An organization's own name, logos and favicon still replace Aether's.
+
 ### Fixed
 
 - Live mail updates work again: the mailbox watch logged out before selecting its folder, so new mail only appeared on the slow poll. Every open session also watches each Inbox, and folder counts refresh every 30 seconds while live.

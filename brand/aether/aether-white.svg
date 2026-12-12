@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 106 106">
+  <title>Aether</title>
+  <g fill="#fff">
+    <path transform="translate(2 5)" d="M2 61L65 17Q79 7 95 8L54 46Q37 63 2 61Z"/>
+    <path transform="translate(2 5)" d="M19 88L95 17L85 88C70 85 62 74 63 61Q46 86 19 88Z"/>
+  </g>
+</svg>
