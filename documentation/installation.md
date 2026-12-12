@@ -348,12 +348,12 @@ With Helm, set `tika.enabled=true`.
 
 ## Upgrades
 
-Each release is a tag, such as `v0.1.0`, with notes in [CHANGELOG.md](../CHANGELOG.md). Back up first, then check out the new tag and rebuild:
+Each release is a tag, such as `v0.3.0`, with notes in [CHANGELOG.md](../CHANGELOG.md). Back up first, then check out the new tag and rebuild:
 
 ```sh
 ./scripts/backup.sh /var/backups/aether
 git fetch --tags
-git checkout v0.2.0
+git checkout v0.3.0
 docker compose up -d --build
 ```
 

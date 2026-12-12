@@ -4,7 +4,7 @@ All notable changes to Aether are recorded in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Before 1.0, a minor version may change the API or the configuration; the notes for that version say how.
 
-## Unreleased
+## 0.3.0 - 2026-12-12
 
 ### Added
 
@@ -60,6 +60,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - A scheduled message is claimed before it is sent, so a failed cleanup cannot send it twice.
 - Webhooks are delivered in their own loop, concurrently, with per-webhook and per-organization limits, so a slow endpoint no longer holds up other organizations or scheduled sends.
 - The architecture documentation states that rate limits refuse requests while Valkey is unreachable.
+
+### Upgrade notes
+
+- Back up the database before upgrading. Migrations 0082 and 0090 run when the API starts: 0082 changes where mail to `dmarc-reports@<domain>` is routed, and 0090 adds a column to scheduled messages. There are no new settings or secrets.
+- Rebuild every image. The API, web app, Postfix, Dovecot and Rspamd changed together.
+- Check every outside service that sends mail as one of your domains, such as a newsletter or ticket system, before upgrading. Without SPF or DKIM aligned with your domain, its mail to mailboxes here is now refused when the domain publishes `p=reject` and filed in Junk otherwise.
+- Submission now needs Rspamd: while it is down, the submission ports answer with a temporary error. Include it in your monitoring.
+- Platform administrators need a role in an organization to add themselves as a delegate, add forwarding or copy rules, export a mailbox, list its deleted items or review held messages there, and can no longer give themselves that role. Ask an owner or administrator of the organization, or add an owner first if it has none.
+- **Breaking:** creating a mailbox with a password for an address that already has an account returns `409 account_exists`. Leave the password out; the account keeps its current sign-in.
+- **Breaking:** SCIM `POST /Users` without `externalId` returns `400`, and requests for an account that is not linked to the provider return `404`. Accounts created over SCIM without an `externalId` are linked the next time the person signs in through that provider.
+- With Helm, the network policy admits only the `monitoring` namespace to the API metrics port 9090. If Prometheus runs in another namespace, add a network policy that allows it. The chart also sets `GOMEMLIMIT` on the API; remove it from `api.extraEnv` if you set it there.
 
 ## 0.2.0 - 2026-11-25
 
