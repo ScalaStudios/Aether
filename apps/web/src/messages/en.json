@@ -82,7 +82,7 @@
   "login": {
     "title": "Sign in",
     "defaultMessage": "Sign in to read your mail and manage your organization.",
-    "footer": "A Scala Studios project",
+    "footer": "A Lunar Labs project",
     "continueWith": "Continue with {name}",
     "signInWith": "Sign in with {name}",
     "email": "Email",
@@ -838,7 +838,7 @@
     "createOrganization": "Create organization",
     "newOrgDescription": "Organizations own domains, mailboxes and members.",
     "slug": "Slug",
-    "slugHint": "Used in URLs and identity provider mappings. Lowercase, for example “scala-studios”.",
+    "slugHint": "Used in URLs and identity provider mappings. Lowercase, for example “lunar-labs”.",
     "defaultLanguage": "Default language",
     "defaultLanguageHint": "Used on the sign-in page, in Aether Mail, and for system emails when a person hasn’t chosen a personal language.",
     "browserDefault": "Browser default",
@@ -1349,7 +1349,7 @@
     },
     "identity": {
       "title": "Identity providers",
-      "description": "Let people sign in with an OpenID Connect provider. Halo is the recommended provider for Scala Studios installations.",
+      "description": "Let people sign in with an OpenID Connect provider. Halo is the recommended provider for Lunar Labs installations.",
       "addOidc": "Add OIDC provider",
       "connectHalo": "Connect Halo",
       "emptyTitle": "No identity providers",

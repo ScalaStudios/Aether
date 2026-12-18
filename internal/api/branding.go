@@ -18,7 +18,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const (

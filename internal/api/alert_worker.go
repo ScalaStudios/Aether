@@ -27,7 +27,7 @@ import (
 	"github.com/prometheus/common/model"
 	"github.com/redis/go-redis/v9"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 const (

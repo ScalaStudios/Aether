@@ -22,8 +22,8 @@ import (
 	"github.com/emersion/go-webdav"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/scalastudios/aether/internal/config"
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/config"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func TestHandlerRoutes(t *testing.T) {

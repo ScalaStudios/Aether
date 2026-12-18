@@ -9,9 +9,9 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/i18n"
+	"github.com/lunarlabsllc/aether/internal/i18n"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 var forwardingModes = []string{"allowed", "domains", "blocked"}

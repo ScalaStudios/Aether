@@ -12,7 +12,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/scalastudios/aether/internal/i18n"
+	"github.com/lunarlabsllc/aether/internal/i18n"
 )
 
 func hostDomain(host string, prefixes ...string) (string, bool) {

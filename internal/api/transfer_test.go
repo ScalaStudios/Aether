@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func TestTransferLimitsStayInsideThePlatform(t *testing.T) {

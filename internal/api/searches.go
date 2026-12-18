@@ -10,7 +10,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 const savedSearchColumns = `id, name, query, unread, flagged, has_attachments, from_text, to_text, since_date, until_date, label_id::text, folder, all_folders, position`

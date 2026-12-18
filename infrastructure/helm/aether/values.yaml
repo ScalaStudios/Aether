@@ -5,7 +5,7 @@ maxLinkBytes: 2147483648
 maxStorageBytes: 107374182400
 
 image:
-  registry: ghcr.io/scalastudios
+  registry: ghcr.io/lunarlabsllc
   tag: main
   pullPolicy: IfNotPresent
 imagePullSecrets: []

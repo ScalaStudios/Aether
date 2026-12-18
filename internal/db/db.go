@@ -11,7 +11,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/scalastudios/aether/migrations"
+	"github.com/lunarlabsllc/aether/migrations"
 )
 
 func Open(ctx context.Context, url string) (*pgxpool.Pool, error) {

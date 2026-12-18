@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 type ownedMailbox struct {

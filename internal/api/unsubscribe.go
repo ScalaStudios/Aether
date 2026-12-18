@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/mail"
 )
 
 var errUnsafeUnsubscribe = errors.New("unsafe unsubscribe url")

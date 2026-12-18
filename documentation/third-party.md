@@ -34,7 +34,7 @@ Next.js, React, TanStack Query, React Hook Form, Zod, Radix UI, shadcn/ui, lucid
 
 The fonts Archivo, Inter, and JetBrains Mono are licensed under the SIL Open Font License 1.1. Their licence files are shipped in `brand/fonts/`.
 
-The Scala Studios logo and brand assets in `brand/` are trademarks of Scala Studios. They are not covered by the AGPL, and forks must not use them to imply endorsement.
+The Lunar Labs logo and brand assets in `brand/` are trademarks of Lunar Labs. They are not covered by the AGPL, and forks must not use them to imply endorsement.
 
 ## Before a release
 

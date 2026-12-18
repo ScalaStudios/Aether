@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: Report security vulnerabilities privately, as [SECURITY.md](https://github.com/ScalaStudios/Aether/blob/main/SECURITY.md) describes, and not in an issue. For mail that is not delivered, check the [troubleshooting page](https://github.com/ScalaStudios/Aether/wiki/Troubleshooting) first.
+      value: Report security vulnerabilities privately, as [SECURITY.md](https://github.com/LunarLabsLLC/Aether/blob/main/SECURITY.md) describes, and not in an issue. For mail that is not delivered, check the [troubleshooting page](https://github.com/LunarLabsLLC/Aether/wiki/Troubleshooting) first.
   - type: dropdown
     id: area
     attributes:

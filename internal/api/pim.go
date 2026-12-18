@@ -18,8 +18,8 @@ import (
 	"github.com/emersion/go-webdav"
 	"github.com/jackc/pgx/v5"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/secrets"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 var objectNamePattern = regexp.MustCompile(`^[A-Za-z0-9._@-]{1,255}$`)
@@ -790,7 +790,7 @@ func (s *Server) saveEvent(w http.ResponseWriter, r *http.Request, p *principal)
 	}
 	doc := ical.NewCalendar()
 	doc.Props.SetText(ical.PropVersion, "2.0")
-	doc.Props.SetText(ical.PropProductID, "-//Scala Studios//Aether//EN")
+	doc.Props.SetText(ical.PropProductID, "-//Lunar Labs//Aether//EN")
 	event := ical.NewEvent()
 	var before calendarEvent
 	if prev != nil && prev.Props.Get(ical.PropRecurrenceID) == nil {

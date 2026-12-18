@@ -27,13 +27,13 @@ import (
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	semconv "go.opentelemetry.io/otel/semconv/v1.40.0"
 
-	"github.com/scalastudios/aether/internal/api"
-	"github.com/scalastudios/aether/internal/auth"
-	"github.com/scalastudios/aether/internal/config"
-	"github.com/scalastudios/aether/internal/db"
-	"github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/mailtrace"
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/api"
+	"github.com/lunarlabsllc/aether/internal/auth"
+	"github.com/lunarlabsllc/aether/internal/config"
+	"github.com/lunarlabsllc/aether/internal/db"
+	"github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/mailtrace"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 func main() {

@@ -6,7 +6,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/scalastudios/aether/internal/mail/queue"
+	"github.com/lunarlabsllc/aether/internal/mail/queue"
 )
 
 func (s *Server) mailQueueReady(w http.ResponseWriter, p *principal) bool {

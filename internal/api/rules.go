@@ -9,8 +9,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/i18n"
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/i18n"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func (s *Server) loadSieveSettings(ctx context.Context, mailboxID string) ([]mailpkg.Rule, mailpkg.AutoReply, error) {

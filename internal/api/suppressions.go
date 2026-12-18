@@ -14,7 +14,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 
-	"github.com/scalastudios/aether/internal/maillog"
+	"github.com/lunarlabsllc/aether/internal/maillog"
 )
 
 type suppression struct {

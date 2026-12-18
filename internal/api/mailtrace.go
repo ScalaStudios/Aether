@@ -12,7 +12,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/mailtrace"
+	"github.com/lunarlabsllc/aether/internal/mailtrace"
 )
 
 const (
