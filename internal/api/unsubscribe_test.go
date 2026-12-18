@@ -9,8 +9,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/scalastudios/aether/internal/config"
-	"github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/config"
+	"github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func TestChooseUnsubscribe(t *testing.T) {

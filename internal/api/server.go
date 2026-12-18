@@ -18,11 +18,11 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/scalastudios/aether/internal/audit"
-	"github.com/scalastudios/aether/internal/config"
-	"github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/mail/queue"
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/audit"
+	"github.com/lunarlabsllc/aether/internal/config"
+	"github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/mail/queue"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const sessionCookie = "aether_session"

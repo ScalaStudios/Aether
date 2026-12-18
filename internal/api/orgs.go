@@ -10,9 +10,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 
-	"github.com/scalastudios/aether/internal/auth"
+	"github.com/lunarlabsllc/aether/internal/auth"
 
-	"github.com/scalastudios/aether/internal/i18n"
+	"github.com/lunarlabsllc/aether/internal/i18n"
 )
 
 type organization struct {

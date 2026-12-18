@@ -10,7 +10,7 @@ import (
 
 	"github.com/emersion/go-milter"
 
-	"github.com/scalastudios/aether/internal/mailflow"
+	"github.com/lunarlabsllc/aether/internal/mailflow"
 )
 
 func milterSession(t *testing.T, after bool) *milter.ClientSession {

@@ -21,7 +21,7 @@ import (
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const (

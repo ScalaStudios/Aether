@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/migrations"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/migrations"
 )
 
 func TestFeatureListsMatchMigration(t *testing.T) {

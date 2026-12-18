@@ -27,7 +27,7 @@ import (
 	"github.com/prometheus/common/expfmt"
 	"github.com/prometheus/common/model"
 
-	"github.com/scalastudios/aether/internal/config"
+	"github.com/lunarlabsllc/aether/internal/config"
 )
 
 func TestAlertRuleBreached(t *testing.T) {

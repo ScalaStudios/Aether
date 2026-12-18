@@ -123,7 +123,7 @@ function DownloadFrame({ title, body, children }: { title: string; body: string;
       <p className="flex items-center gap-2 text-sm text-fg-tertiary">
         <Image src="/brand/scala-symbol-gradient.svg" alt="" width={24} height={31} className="h-[31px] w-6 light:hidden" />
         <Image src="/brand/scala-symbol-ink.svg" alt="" width={24} height={31} className="hidden h-[31px] w-6 light:block" />
-        A Scala Studios project
+        A Lunar Labs project
       </p>
     </main>
   )

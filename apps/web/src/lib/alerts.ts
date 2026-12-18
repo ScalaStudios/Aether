@@ -20,4 +20,4 @@ export const alertCategories: Record<AlertCategory, string> = {
   storage: "Storage",
 }
 
-export const alertDocsUrl = "https://github.com/ScalaStudios/Aether/blob/main/documentation/installation.md#alerts"
+export const alertDocsUrl = "https://github.com/LunarLabsLLC/Aether/blob/main/documentation/installation.md#alerts"

@@ -13,7 +13,7 @@ import (
 	"golang.org/x/net/idna"
 	"golang.org/x/text/unicode/norm"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 type senderSettings struct {

@@ -35,7 +35,7 @@ Run these checks:
 - Add schema changes as a new numbered file in `migrations/`. Never edit a migration that has shipped.
 - Every new endpoint must check tenant scope, and `tests/integration/tenant_test.go` must cover it.
 - Keep code free of comments. Choose names that explain the code.
-- UI work follows the Scala Studios brand guidelines:
+- UI work follows the Lunar Labs brand guidelines:
   - the 4 pt spacing scale
   - Archivo, Inter, and JetBrains Mono
   - Ember as the single accent colour

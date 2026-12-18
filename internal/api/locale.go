@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/scalastudios/aether/internal/i18n"
+	"github.com/lunarlabsllc/aether/internal/i18n"
 )
 
 func (s *Server) orgDefaultLocale(ctx context.Context, orgID string) string {

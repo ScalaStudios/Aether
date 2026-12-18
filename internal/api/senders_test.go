@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func TestLookalikeDomain(t *testing.T) {

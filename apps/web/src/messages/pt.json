@@ -81,7 +81,7 @@
   "login": {
     "title": "Entrar",
     "defaultMessage": "Entre para ler seus e-mails e gerenciar sua organização.",
-    "footer": "Um projeto Scala Studios",
+    "footer": "Um projeto Lunar Labs",
     "continueWith": "Continuar com {name}",
     "signInWith": "Entrar com {name}",
     "email": "E-mail",
@@ -836,7 +836,7 @@
     "createOrganization": "Criar organização",
     "newOrgDescription": "As organizações possuem domínios, caixas de e-mail e membros.",
     "slug": "Slug",
-    "slugHint": "Usado em URLs e mapeamentos de provedores de identidade. Em minúsculas, por exemplo “scala-studios”.",
+    "slugHint": "Usado em URLs e mapeamentos de provedores de identidade. Em minúsculas, por exemplo “lunar-labs”.",
     "defaultLanguage": "Idioma padrão",
     "defaultLanguageHint": "Usado na página de login, no Aether Mail e em e-mails do sistema quando a pessoa não escolheu um idioma pessoal.",
     "browserDefault": "Padrão do navegador",
@@ -1335,7 +1335,7 @@
     },
     "identity": {
       "title": "Provedores de identidade",
-      "description": "Permita o login com um provedor OpenID Connect. O Halo é o provedor recomendado para instalações da Scala Studios.",
+      "description": "Permita o login com um provedor OpenID Connect. O Halo é o provedor recomendado para instalações da Lunar Labs.",
       "addOidc": "Adicionar provedor OIDC",
       "connectHalo": "Conectar Halo",
       "emptyTitle": "Nenhum provedor de identidade",

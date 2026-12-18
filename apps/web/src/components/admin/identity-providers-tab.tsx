@@ -109,7 +109,7 @@ export function IdentityProvidersTab({ organizations }: { organizations: Organiz
     <section className="flex flex-col gap-6">
       <SectionHeader
         title="Identity providers"
-        description="Let people sign in with an OpenID Connect provider. Halo is the recommended provider for Scala Studios installations."
+        description="Let people sign in with an OpenID Connect provider. Halo is the recommended provider for Lunar Labs installations."
         actions={
           <>
             <Button variant="secondary" onClick={() => setEditing({ mode: "generic" })}>

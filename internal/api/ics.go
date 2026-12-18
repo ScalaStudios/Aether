@@ -16,7 +16,7 @@ import (
 	"github.com/emersion/go-webdav"
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const (
@@ -27,7 +27,7 @@ const (
 
 func newCalendar() *ical.Calendar {
 	cal := ical.NewCalendar()
-	cal.Props.SetText(ical.PropProductID, "-//Scala Studios//Aether//EN")
+	cal.Props.SetText(ical.PropProductID, "-//Lunar Labs//Aether//EN")
 	cal.Props.SetText(ical.PropVersion, "2.0")
 	return cal
 }
@@ -361,7 +361,7 @@ func compileCalendar(objects []string) (string, error) {
 	}
 	out.Children = append(out.Children, events...)
 	if len(out.Children) == 0 {
-		return "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Scala Studios//Aether//EN\r\nEND:VCALENDAR\r\n", nil
+		return "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Lunar Labs//Aether//EN\r\nEND:VCALENDAR\r\n", nil
 	}
 	addTimezones(out)
 	var buf bytes.Buffer

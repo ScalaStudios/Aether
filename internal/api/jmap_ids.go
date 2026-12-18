@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 func likePrefix(name string) string {

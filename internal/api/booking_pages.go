@@ -14,8 +14,8 @@ import (
 	"github.com/emersion/go-ical"
 	"github.com/jackc/pgx/v5"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/secrets"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const maxBookingTypes = 20

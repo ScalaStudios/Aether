@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/scalastudios/aether/internal/mail/queue"
+	"github.com/lunarlabsllc/aether/internal/mail/queue"
 )
 
 func main() {

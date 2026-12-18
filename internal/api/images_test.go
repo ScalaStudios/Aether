@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/scalastudios/aether/internal/config"
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/config"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func testImageServer() *Server {

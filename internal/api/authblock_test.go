@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/scalastudios/aether/internal/config"
+	"github.com/lunarlabsllc/aether/internal/config"
 )
 
 func TestBlockKeyGroupsIPv6ByPrefix(t *testing.T) {

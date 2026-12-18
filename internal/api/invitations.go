@@ -14,9 +14,9 @@ import (
 	"github.com/emersion/go-webdav"
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/i18n"
-	mailpkg "github.com/scalastudios/aether/internal/mail"
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/i18n"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const maxAttendees = 100

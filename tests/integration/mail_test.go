@@ -21,7 +21,7 @@ import (
 	"github.com/emersion/go-imap/v2"
 	"github.com/emersion/go-sasl"
 	"github.com/emersion/go-smtp"
-	"github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/mail"
 )
 
 type world struct {

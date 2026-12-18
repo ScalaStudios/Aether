@@ -70,7 +70,7 @@ func memberUIDs(card vcard.Card) []string {
 func buildGroupCard(uid, name string, members []string) vcard.Card {
 	card := vcard.Card{}
 	card.SetValue(vcard.FieldVersion, "3.0")
-	card.SetValue(vcard.FieldProductID, "-//Scala Studios//Aether//EN")
+	card.SetValue(vcard.FieldProductID, "-//Lunar Labs//Aether//EN")
 	card.SetValue(vcard.FieldUID, uid)
 	card.SetValue(vcard.FieldFormattedName, name)
 	card.SetName(&vcard.Name{FamilyName: name})

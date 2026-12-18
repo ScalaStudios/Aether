@@ -8,7 +8,7 @@ import (
 	"github.com/emersion/go-imap/v2"
 	"github.com/jackc/pgx/v5"
 
-	"github.com/scalastudios/aether/internal/mail"
+	"github.com/lunarlabsllc/aether/internal/mail"
 )
 
 var importPermitted = `m.active AND d.active AND d.verified_at IS NOT NULL AND

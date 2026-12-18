@@ -18,7 +18,7 @@ import (
 	"github.com/emersion/go-webdav"
 	"github.com/google/uuid"
 
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 func (s *Server) pimCtx(ctx context.Context, userID string) (context.Context, error) {

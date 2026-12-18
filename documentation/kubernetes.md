@@ -1,6 +1,6 @@
 # Kubernetes (Helm)
 
-The chart in `infrastructure/helm/aether` deploys the same services as the Compose stack. It uses the images that `.github/workflows/images.yml` publishes to `ghcr.io/scalastudios/aether-*`. While the repository is private, those images are private too: add a pull secret and list it in `imagePullSecrets`.
+The chart in `infrastructure/helm/aether` deploys the same services as the Compose stack. It uses the images that `.github/workflows/images.yml` publishes to `ghcr.io/lunarlabsllc/aether-*`. While the repository is private, those images are private too: add a pull secret and list it in `imagePullSecrets`.
 
 ```sh
 helm install aether infrastructure/helm/aether -n aether --create-namespace \

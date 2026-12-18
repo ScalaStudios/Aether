@@ -8,7 +8,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func folderPath(parent, name string) (string, bool) {

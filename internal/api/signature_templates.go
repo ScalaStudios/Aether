@@ -20,7 +20,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"golang.org/x/image/draw"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 const defaultSignatureHTML = `<table style="border-collapse: collapse"><tbody><tr>

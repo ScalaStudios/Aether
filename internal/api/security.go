@@ -19,8 +19,8 @@ import (
 	"github.com/redis/go-redis/v9"
 	"rsc.io/qr"
 
-	"github.com/scalastudios/aether/internal/auth"
-	"github.com/scalastudios/aether/internal/secrets"
+	"github.com/lunarlabsllc/aether/internal/auth"
+	"github.com/lunarlabsllc/aether/internal/secrets"
 )
 
 const (

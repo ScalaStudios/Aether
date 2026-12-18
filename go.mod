@@ -1,4 +1,4 @@
-module github.com/scalastudios/aether
+module github.com/lunarlabsllc/aether
 
 go 1.27
 

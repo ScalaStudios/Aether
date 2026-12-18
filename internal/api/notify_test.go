@@ -7,7 +7,7 @@ import (
 
 	"github.com/emersion/go-ical"
 
-	mailpkg "github.com/scalastudios/aether/internal/mail"
+	mailpkg "github.com/lunarlabsllc/aether/internal/mail"
 )
 
 func TestFoldersForUsesInboxUnlessTurnedOff(t *testing.T) {

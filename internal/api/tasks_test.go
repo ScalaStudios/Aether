@@ -23,7 +23,7 @@ func TestTaskRoundTrip(t *testing.T) {
 	}
 	cal := ical.NewCalendar()
 	cal.Props.SetText(ical.PropVersion, "2.0")
-	cal.Props.SetText(ical.PropProductID, "-//Scala Studios//Aether//EN")
+	cal.Props.SetText(ical.PropProductID, "-//Lunar Labs//Aether//EN")
 	cal.Children = append(cal.Children, comp)
 	var buf strings.Builder
 	if err := ical.NewEncoder(&buf).Encode(cal); err != nil {

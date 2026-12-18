@@ -1,10 +1,10 @@
 <h1><img src=".github/assets/banner.png" alt="Aether: open-source, self-hosted email platform" width="100%"></h1>
 
-[![Release](https://img.shields.io/github/v/tag/ScalaStudios/Aether?sort=semver&style=flat&label=release&labelColor=2a2724&color=fa7e26)](CHANGELOG.md)
+[![Release](https://img.shields.io/github/v/tag/LunarLabsLLC/Aether?sort=semver&style=flat&label=release&labelColor=2a2724&color=fa7e26)](CHANGELOG.md)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-57534d?style=flat&labelColor=2a2724)](LICENSE)
 [![Docker Compose](https://img.shields.io/badge/docker%20compose-v2-57534d?style=flat&labelColor=2a2724)](#requirements)
 
-**Aether is an open-source email platform that you host yourself.** It runs your mail server, webmail, calendar and contacts from one Docker Compose file, and people sign in with a local account, [Halo](https://github.com/ScalaStudios/Halo) or any OpenID Connect provider.
+**Aether is an open-source email platform that you host yourself.** It runs your mail server, webmail, calendar and contacts from one Docker Compose file, and people sign in with a local account, [Halo](https://github.com/LunarLabsLLC/Halo) or any OpenID Connect provider.
 
 In mail server terms, Aether is Postfix for SMTP, Dovecot for IMAP and Rspamd for spam filtering and DKIM, configured from PostgreSQL by a Go control plane, so nobody edits map files by hand. On top of that stack it adds a web admin console for domains, mailboxes and aliases, Aether Mail for reading and sending in the browser, JMAP for mail, calendars and contacts, and CalDAV and CardDAV for calendar and contacts apps.
 
@@ -17,7 +17,7 @@ In mail server terms, Aether is Postfix for SMTP, Dovecot for IMAP and Rspamd fo
 </p>
 
 > [!NOTE]
-> Aether is pre-1.0 and runs Scala Studios' own mail at scala.gg. The current release is 0.3.0, and [CHANGELOG.md](CHANGELOG.md) lists what is in it. The API and configuration may change before 1.0. [Known limitations](#known-limitations) lists what is not built.
+> Aether is pre-1.0 and runs Lunar Labs' own mail at lunarlabs.dev. The current release is 0.3.0, and [CHANGELOG.md](CHANGELOG.md) lists what is in it. The API and configuration may change before 1.0. [Known limitations](#known-limitations) lists what is not built.
 
 ![Aether Mail with the inbox of a demo organization and a message open in the reading pane](.github/assets/webmail.png)
 
@@ -101,7 +101,7 @@ To receive and send real mail, you also need:
 ### Run it locally
 
 ```bash
-git clone https://github.com/ScalaStudios/Aether.git && cd Aether
+git clone https://github.com/LunarLabsLLC/Aether.git && cd Aether
 ./scripts/setup.sh dev
 docker compose up -d --build
 echo 'choose-a-long-password' | docker compose exec -T api aether bootstrap-admin --email admin@aether.test --password-stdin
@@ -123,7 +123,7 @@ The development stack uses a self-signed certificate for `mail.aether.test` and 
 Point an `A` record such as `mail.example.com` at the server and set its PTR record to the same name. Then:
 
 ```bash
-git clone --branch v0.3.0 https://github.com/ScalaStudios/Aether.git && cd Aether
+git clone --branch v0.3.0 https://github.com/LunarLabsLLC/Aether.git && cd Aether
 ./scripts/setup.sh
 ```
 
@@ -285,7 +285,7 @@ The Go API is the only component that writes application data. It keeps organiza
 
 ## Contributing
 
-Bug reports, fixes, documentation and features are welcome. Report bugs and propose features in [GitHub issues](https://github.com/ScalaStudios/Aether/issues), and open an issue before starting anything large, such as a new feature, a new dependency or a schema change. [CONTRIBUTING.md](CONTRIBUTING.md) covers the development setup, the checks a pull request must pass and the code style. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). The integration tests run against the real Postfix, Dovecot, Rspamd and PostgreSQL containers:
+Bug reports, fixes, documentation and features are welcome. Report bugs and propose features in [GitHub issues](https://github.com/LunarLabsLLC/Aether/issues), and open an issue before starting anything large, such as a new feature, a new dependency or a schema change. [CONTRIBUTING.md](CONTRIBUTING.md) covers the development setup, the checks a pull request must pass and the code style. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). The integration tests run against the real Postfix, Dovecot, Rspamd and PostgreSQL containers:
 
 ```bash
 AETHER_IMAP_ADDR=toxiproxy:1143 AETHER_DOVECOT_API_URL=http://toxiproxy:18089 \
@@ -299,7 +299,7 @@ The first command routes the API's Dovecot connections through toxiproxy so that
 
 ## Security
 
-Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/ScalaStudios/Aether/security/advisories/new), never in a public issue. [SECURITY.md](SECURITY.md) lists what to include and what is in scope.
+Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/LunarLabsLLC/Aether/security/advisories/new), never in a public issue. [SECURITY.md](SECURITY.md) lists what to include and what is in scope.
 
 Postfix trusts only loopback, so a client without authentication can deliver only to Aether's own verified domains, and the integration tests check that relaying and spoofing are refused. Submission requires TLS before authentication, and Rspamd limits each sender to a bucket of 100 messages that drains at 200 an hour. Passwords are hashed with Argon2id, and sessions and app passwords are stored only as SHA-256 hashes. Every state-changing request needs a CSRF token bound to the session, and every API lookup checks the caller's organization. Aether Mail sanitizes HTML. Remote images stay blocked until a reader or the organization allows them, and then load only through Aether's image proxy. [Architecture](documentation/architecture.md#trust-boundaries) describes each trust boundary.
 
@@ -307,4 +307,4 @@ Postfix trusts only loopback, so a client without authentication can deliver onl
 
 Aether is licensed under the [GNU Affero General Public License v3.0 or later](LICENSE). Postfix, Dovecot, Rspamd, Valkey and PostgreSQL run as separate processes under their own licenses; [third-party components](documentation/third-party.md) lists them.
 
-Aether is a Scala Studios project.
+Aether is a Lunar Labs project.
